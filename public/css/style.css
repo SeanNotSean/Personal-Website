@@ -1,22 +1,65 @@
-body.login-page {
-  background-image: radial-gradient(circle 400px at 175px 250px, #8CB2ED, #476CBB);
-  margin: 0;
-  min-height: 100vh;
+/* ---------- 4:3 STAGE (applies to every page) ----------
+   Design size: 1024 x 768
+   Conversions: px wide / 1024 = cqw    px tall / 768 = cqh */
+
+html {
+  background: #000;
+  height: 100%;
   display: grid;
-  grid-template-rows: 200px 4px 1fr 4px 200px;
+  place-items: center;
 }
+
+body {
+  margin: 0;
+  width: min(100vw, 133.333dvh);
+  aspect-ratio: 4 / 3;
+  container-type: size;
+}
+
+/* ---------- LOGIN PAGE ---------- */
 
 header.rectangleTop {
   background-color: #003199;
 }
 
 header.stripeWhite {
-  background-image: linear-gradient(90deg, #003199, #d5e7fa 200px, #476CBB);
+  background-image: linear-gradient(90deg, #003199, #d5e7fa 25%, #476CBB);
+}
+
+body.login-page {
+  background-image: radial-gradient(ellipse 22% 29% at 15% 25%, #8CB2ED, #476CBB);
+  display: grid;
+  grid-template-rows: 15% 0.35% 1fr 0.35% 15%;
+  font-family: 'Franklin Gothic Light', 'Libre Franklin', Arial, sans-serif;
+  font-style: normal;
+}
+
+main {
+  position: relative;
+}
+
+.windows-logo-white img{
+  width: 100%;
+  height: auto;
+}
+
+.windows-logo-white {
+  width: 15.5cqw;
+  position: absolute;
+  top: 5%;
+  left: 55%;
+  transform: translateX(-10%);
+  filter: contrast(75%) saturate(80%) brightness(110%);
+}
+
+.intro-message {
+  color: white;
+  font-size: 4.69cqw;
 }
 
 footer.stripeYellow {
   background-image: #E39758;
-  background-image: linear-gradient(90deg, #022061, #E39758 200px, #003199);
+  background-image: linear-gradient(90deg, #022061, #E39758 25%, #003199);
 }
 
 footer.rectangleBtm {
