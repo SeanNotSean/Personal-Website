@@ -68,4 +68,41 @@ footer.stripeYellow {
 
 footer.rectangleBtm {
   background-image: linear-gradient(90deg, #363BAA, #003199);
+  display: flex;
+}
+
+button.shutdown-icon {
+  position: absolute;
+  bottom: 7.5%;
+  left: 21%;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow:0 2px 4px 0 #022061;
+  box-shadow:hover 0 2px 4px 0 #022061;
+  
+  padding: 0;
+  min-width: 0;
+  min-height: 0;
+}
+
+.shutdown-icon:not(:disabled):hover {
+  box-shadow: 0 2px 4px 0 #022061;
+}
+
+.shutdown-icon img {
+  width: 3cqw;
+  height: auto;
+}
+
+.shutdown-icon .shutdown-icon-pressed {
+  display: none;
+}
+
+.shutdown-icon:active .shutdown-icon-pressed {
+  display: block;
+}
+
+.shutdown-icon:active .shutdown-icon-normal {
+  display: none;
 }
