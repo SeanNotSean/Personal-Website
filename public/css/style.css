@@ -7,6 +7,20 @@ html {
   height: 100%;
   display: grid;
   place-items: center;
+
+  cursor: url("../assets/cursors/default_arrow.cur"), auto;
+}
+
+a, button {
+  cursor: url("../assets/cursors/default_link.cur"), pointer;
+}
+
+input, textarea {
+  cursor: url("../assets/cursors/default_ibeam.cur"), text; 
+}
+
+:disabled {
+  cursor: url("../assets/cursors/default_no.cur"), not-allowed;
 }
 
 body {
@@ -14,6 +28,8 @@ body {
   width: min(100vw, 133.333dvh);
   aspect-ratio: 4 / 3;
   container-type: size;
+
+  cursor: url(mycursor.cur);
 }
 
 /* ---------- LOGIN PAGE ---------- */
@@ -30,6 +46,7 @@ body.login-page {
   background-image: radial-gradient(ellipse 22% 29% at 15% 25%, #8CB2ED, #476CBB);
   display: grid;
   grid-template-rows: 15% 0.35% 1fr 0.35% 15%;
+
   font-family: 'Franklin Gothic Book', 'Franklin Gothic Medium', 'Libre Franklin', Arial, sans-serif;
   font-style: normal;
 }
@@ -42,6 +59,7 @@ main::after {
   content: "";
   position: absolute;
   inset: 0;
+
   background-image: radial-gradient(ellipse 45% 75% at 92% 79%, #476CBB, #476cbbed, transparent),
                     radial-gradient(ellipse 45% 75% at 92% 79%, #476CBB, transparent);
   pointer-events: none;
@@ -58,16 +76,19 @@ main::after {
   top: 5%;
   left: 55%;
   transform: translateX(-10%);
+
   filter: contrast(75%) saturate(80%) brightness(110%) opacity(95%);
 }
 
 .intro-message {
   color: #e7eff9;
   font-size: 2.85cqw;
+
   position: absolute;
   top: 30%;
   left: 29.5%;
   margin: 0;
+
   z-index: 10;
 }
 
@@ -77,23 +98,26 @@ main::after {
   left: 19.5%;
   width: 55%;
   height: 43%;
-
 }
 
 .account-selection-areaRect {
   position: absolute;
+
   border-radius: 9px;
   background-color: #003199;
+
   top: 20%;
   left: 8.5%;
   width: 64cqw;
   height: 10cqw;
+
   border: 0.1cqw solid #e7eff9;
 }
 
 .account-name {
   color: #e7eff9;
   font-size: 2.85cqw;
+
   position: absolute;
   top: 9.5%;
   left: 16.5%;
@@ -102,11 +126,13 @@ main::after {
 
 button.account-button {
   position: absolute;
+
   padding: 0;
   min-width: 1;
   min-height: 1;
   bottom: 12%;
   left: 2%;
+
   border-radius: 5%;
   background: #e7c93f;
   border: none;
@@ -117,6 +143,7 @@ button.account-button {
 .account-button img {
   width: 7cqw;
   height: auto;
+
   border-radius: 5%;
   border-right: 0.25cqw solid rgba(240, 243, 237, 0.85);
   border-bottom: 0.25cqw solid rgba(240, 243, 237, 0.85);
@@ -125,11 +152,13 @@ button.account-button {
 .tinyWhite-line {
   /* ----- THIN LINE LEFT OF THE ACCOUNT ----- */
   background-image: linear-gradient(0deg, transparent, #e7eff9, transparent);
+
   position: absolute;
   left: 0;
   top: -2%;
   bottom: -5%;
   width: 0.12cqw;
+
   opacity: 40%;
 }
 
@@ -147,6 +176,7 @@ button.shutdown-icon {
   position: absolute;
   bottom: 7.5%;
   left: 21%;
+
   background: none;
   border: none;
   border-radius: 0;
@@ -170,6 +200,7 @@ button.shutdown-icon {
 .shutdown-icon-label {
   color: #e7eff9;
   font-size: 2.85cqw;
+
   position: absolute;
   top: 88%;
   left: 23.5%;
@@ -192,9 +223,11 @@ button.shutdown-icon {
   color: #e7eff9;
   font-size: 1.65cqw;
   font-weight: lighter;
+
   position: absolute;
   top: 88%;
   left: 49%;
   margin: 0;
+
   font-family: "Pixelated MS Sans Serif", Tahoma;
 }
