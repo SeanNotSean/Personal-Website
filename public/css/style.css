@@ -28,8 +28,6 @@ body {
   width: min(100vw, 133.333dvh);
   aspect-ratio: 4 / 3;
   container-type: size;
-
-  cursor: url(mycursor.cur);
 }
 
 /* ---------- LOGIN PAGE ---------- */
@@ -166,7 +164,6 @@ button.account-button {
 }
 
 footer.stripeYellow {
-  background-image: #E39758;
   background-image: linear-gradient(90deg, #022061, #E39758 25%, #003199);
 }
 
