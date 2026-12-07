@@ -103,7 +103,7 @@ main::after {
 .account-selection-areaRect {
   position: absolute;
 
-  border-radius: 9px;
+  border-radius: 0.9cqw;
   background-color: #003199;
 
   top: 20%;
@@ -128,8 +128,8 @@ button.account-button {
   position: absolute;
 
   padding: 0;
-  min-width: 1;
-  min-height: 1;
+  min-width: 0;
+  min-height: 0;
   bottom: 12%;
   left: 2%;
 
@@ -143,10 +143,13 @@ button.account-button {
 .account-button img {
   width: 7cqw;
   height: auto;
+  margin-left: 2%;
 
   border-radius: 5%;
-  border-right: 0.25cqw solid rgba(240, 243, 237, 0.85);
-  border-bottom: 0.25cqw solid rgba(240, 243, 237, 0.85);
+  border-right: 0.25cqw solid rgba(240, 243, 237, 0.75);
+  border-bottom: 0.25cqw solid rgba(240, 243, 237, 0.75);
+
+  display: block;
 }
 
 .tinyWhite-line {
@@ -180,8 +183,7 @@ button.shutdown-icon {
   background: none;
   border: none;
   border-radius: 0;
-  box-shadow:0 2px 4px 0 #022061;
-  box-shadow:hover 0 2px 4px 0 #022061;
+  box-shadow:0 0.2cqw 0.4cqw 0 #022061;
   
   padding: 0;
   min-width: 0;
@@ -189,12 +191,13 @@ button.shutdown-icon {
 }
 
 .shutdown-icon:not(:disabled):hover {
-  box-shadow: 0 2px 4px 0 #022061;
+  box-shadow: 0 0.2cqw 0.4cqw 0 #022061;
 }
 
 .shutdown-icon img {
   width: 3cqw;
   height: auto;
+  display: block;
 }
 
 .shutdown-icon-label {
@@ -202,7 +205,7 @@ button.shutdown-icon {
   font-size: 2.85cqw;
 
   position: absolute;
-  top: 88%;
+  top: 88.25%;
   left: 23.5%;
   margin: 0;
 }
