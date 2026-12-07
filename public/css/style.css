@@ -288,7 +288,12 @@ body.is-welcome .account-selection-areaRect {
 /* - Changes done once Welcome-state is active - */
 body.is-welcome,
 body.is-welcome * {
-  cursor: url("../assets/cursors/default_wait.cur"), auto;
+  cursor: url("../assets/cursors/default_arrow.cur"), default;
+}
+
+body.is-busy,
+body.is-busy * {
+  cursor: url("../assets/cursors/default_wait.cur"), wait;
 }
 
 body.is-welcome button.account-button {
@@ -297,6 +302,11 @@ body.is-welcome button.account-button {
 
 body.is-welcome .account-name {
   top: -123%;
+}
+
+body.is-welcome .account-button img {
+  border-right: 0.25cqw solid rgba(127, 130, 132, 0.75);
+  border-bottom: 0.25cqw solid rgba(127, 130, 132, 0.75);
 }
 
 body.is-welcome main::after {
@@ -312,10 +322,10 @@ body.is-welcome main::after {
     transform: translateY(1cqh);
   }
   85% {
-    transform: translateY(5cqh);
+    transform: translateY(5.75cqh);
   }
   92% {
-    transform: translateY(6.5cqh);
+    transform: translateY(6.75cqh);
   }
 
   100% {
@@ -333,9 +343,9 @@ body.is-welcome main::after {
 }
 
 body.is-welcome .account-selection-areaRect {
-  animation: account-settle 0.6s step-end 0.1s forwards;
+  animation: account-settle 0.7s step-end 0.1s forwards;
 }
 
 body.is-welcome .loading-message {
-  animation: loading-message-appear 0.1s step-end 0.05s forwards;
+  animation: loading-message-appear 0.4s step-end 0.1s forwards;
 }
